@@ -12,6 +12,10 @@ Flight Unit anywhere and fly it freely around the map. Work in progress.
 | **Space / Ctrl** | up / down |
 | **Alt** (held) | faster |
 
+These are the defaults: Menu (Insert) > Scripts > **Free Flight** lists every action with its key; click one and press
+the new key (Esc cancels). Saved at once in `nierframework/free_flight.cfg`; **Reset keys** restores the defaults.
+Insert can't be used (it opens the NierFramework menu).
+
 The partner gets on its own Flight Unit too (the game's `Pl0000.setBuddyFlightUnit`) and follows in formation behind
 and to the right of you. When you land, it lands too and is placed next to you a moment later.
 
@@ -34,4 +38,3 @@ Uninstall by deleting `nierframework/autorun/free_flight.lua`.
 ## Known limitations
 
 - Prototype: no flight-mode camera, no pitch / roll, collisions are whatever the game does with a teleported ship.
-- F9 is fixed in the script (change `VK.F9` to remap).
