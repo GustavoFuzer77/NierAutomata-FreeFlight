@@ -3,6 +3,9 @@
 Free flight for NieR:Automata on [NierFramework](https://github.com/GustavoFuzer77/NierAutomata-Framework): call the
 Flight Unit anywhere and fly it freely around the map. Work in progress.
 
+## Mod page
+https://www.nexusmods.com/nierautomata/mods/861
+
 ## Usage
 
 | Key | Action |
